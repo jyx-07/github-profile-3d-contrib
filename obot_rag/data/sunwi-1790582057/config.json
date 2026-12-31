@@ -1,0 +1,15 @@
+{
+  "id_field": "\uc0ac\uc6a9\uc790ID",
+  "text_fields": ["\uc0ac\uc6a9\uc790ID", "\ubcc4\uba85", "\uc815\ub2f5\ub960"],
+  "numeric_fields": ["\uc21c\uc704", "\ud1b5\uacfc", "\uc81c\ucd9c"],
+  "filter_fields": ["\ubcc4\uba85", "\uc815\ub2f5\ub960", "\ud1b5\uacfc", "\uc81c\ucd9c"],
+  "display_fields": ["\uc21c\uc704", "\uc0ac\uc6a9\uc790ID", "\ubcc4\uba85", "\ud1b5\uacfc", "\uc81c\ucd9c", "\uc815\ub2f5\ub960"],
+  "doc_summary": "\ucf54\ub529 \ubb38\uc81c \ud480\uc774 \uc21c\uc704\ud45c\ub85c, \uc0ac\uc6a9\uc790 17\uba85\uc758 \uc21c\uc704, \uc0ac\uc6a9\uc790ID, \ubcc4\uba85, \ud1b5\uacfc \uc218, \uc81c\ucd9c \uc218, \uc815\ub2f5\ub960\uc744 \ub2f4\uace0 \uc788\ub2e4.",
+  "default_top_k": 10,
+  "query_task": "Look up users in a programming problem ranking table by nickname, user ID, rank, pass/submission counts, or accuracy rate.",
+  "slug": "sunwi-1790582057",
+  "document": "\u1109\u116e\u11ab\u110b\u1171_1790582057.csv",
+  "obot_template_version": "1.0.0",
+  "config_source": "claude",
+  "obot_base_url": "https://obot.https.gsmsv.site/api/v1"
+}
